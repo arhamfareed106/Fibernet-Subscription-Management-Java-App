@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.mobileapp-debug-34:/layout_order_list_item_admin.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/order_list_item_admin.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_admin_dashboard.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mobileapp-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_input_background.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/input_background.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mobileapp-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/xml_backup_rules.xml.flat",
+        "source": "com.mobileapp-main-36:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/xml_data_extraction_rules.xml.flat",
+        "source": "com.mobileapp-main-36:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_button_danger.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/button_danger.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_registration.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_registration.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_card_background.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_user_list.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_user_list.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_gradient_background.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/gradient_background.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_user_dashboard.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_user_dashboard.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_logo.png.flat",
+        "source": "com.mobileapp-main-36:/drawable/logo.png"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_order_form.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_order_form.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_login.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_order_management.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_order_management.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_button_secondary.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/button_secondary.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_activity_order_list.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/activity_order_list.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_order_list_item_user.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/order_list_item_user.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/drawable_button_primary.xml.flat",
+        "source": "com.mobileapp-main-36:/drawable/button_primary.xml"
+    },
+    {
+        "merged": "com.mobileapp-debug-34:/layout_user_list_item.xml.flat",
+        "source": "com.mobileapp-main-36:/layout/user_list_item.xml"
+    }
+]

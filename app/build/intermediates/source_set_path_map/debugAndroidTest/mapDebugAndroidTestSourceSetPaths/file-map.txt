@@ -1,0 +1,6 @@
+com.mobileapp.test.app-jetified-annotation-experimental-1.3.0-0 C:\Users\talha\.gradle\caches\8.13\transforms\0557acab12fd4c4e623dee07fd737d9d\transformed\jetified-annotation-experimental-1.3.0\res
+com.mobileapp.test.app-jetified-core-1.5.0-1 C:\Users\talha\.gradle\caches\8.13\transforms\86cc4d70592cbd392d14c8181a4a4855\transformed\jetified-core-1.5.0\res
+com.mobileapp.test.app-androidTest-2 C:\Users\talha\Downloads\Java App Fibernet Subscription Management\app\build\generated\res\resValues\androidTest\debug
+com.mobileapp.test.app-mergeDebugAndroidTestResources-3 C:\Users\talha\Downloads\Java App Fibernet Subscription Management\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.mobileapp.test.app-mergeDebugAndroidTestResources-4 C:\Users\talha\Downloads\Java App Fibernet Subscription Management\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.mobileapp.test.app-debugAndroidTest-5 C:\Users\talha\Downloads\Java App Fibernet Subscription Management\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
